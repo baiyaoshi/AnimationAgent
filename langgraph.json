@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "chief_agent": "./app/agents/animation_agent.py:agent"
+  },
+  "env": ".env"
+}
